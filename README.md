@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35849064/README.md)
 <div align="center">
 
 <img src="logeshwaran-hero.svg" alt="Logeshwaran G. — Aspiring Full-Stack Developer" width="100%">
@@ -177,18 +176,13 @@ The source repository is private; no public source link is provided.
 
 <div align="center">
 
-<a href="https://github.com/Logeshwaran2020">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Logeshwaran2020&show_icons=true&hide_border=true&bg_color=10070C&title_color=E5B5C7&text_color=F8F0F3&icon_color=C77B9B" alt="GitHub stats">
+<a href="https://github.com/Logeshwaran2020?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE-PUBLIC%20REPOSITORIES-701A3D?style=for-the-badge&logo=github&logoColor=F8F0F3" alt="Explore public repositories">
 </a>
-<a href="https://github.com/Logeshwaran2020">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Logeshwaran2020&layout=compact&hide_border=true&bg_color=10070C&title_color=E5B5C7&text_color=F8F0F3" alt="Top languages">
-</a>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Logeshwaran2020&bg_color=10070c&color=e5b5c7&line=c77b9b&point=f8f0f3&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%">
 
 </div>
 
-<sub>GitHub cards use external services and may occasionally be unavailable or rate-limited. They display service-reported data, not manually entered statistics.</sub>
+Your contribution calendar is provided directly by GitHub on this profile page, below the README. This keeps contribution activity genuine and avoids unreliable third-party graph images.
 
 ## ✦ Find Me
 
