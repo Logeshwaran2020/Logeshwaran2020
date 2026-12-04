@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@main/logeshwaran-hero.svg" alt="Logeshwaran G. — Aspiring Full-Stack Developer" width="100%">
+<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@21de56d3f02efb81b2ac0235666463bb1de05b3e/logeshwaran-hero.svg" alt="Logeshwaran G. — Aspiring Full-Stack Developer" width="100%">
 
 <br>
 <a href="https://github.com/Logeshwaran2020"><img src="https://img.shields.io/badge/GITHUB-LOGESHWARAN2020-451126?style=for-the-badge&logo=github&logoColor=F8F0F3" alt="GitHub"></a>
@@ -192,5 +192,5 @@ The source repository is private and is therefore not linked publicly.
 </div>
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@main/logeshwaran-footer.svg" alt="Thanks for visiting" width="100%">
+<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@21de56d3f02efb81b2ac0235666463bb1de05b3e/logeshwaran-footer.svg" alt="Thanks for visiting" width="100%">
 </div>
