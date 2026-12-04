@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112" role="img" aria-labelledby="title desc">
+<title id="title">01 / ABOUT ME</title><desc id="desc">Animated midnight burgundy section heading for Logeshwaran's developer portfolio.</desc>
+<defs>
+ <linearGradient id="bg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10070C"/><stop offset=".52" stop-color="#260D19"/><stop offset="1" stop-color="#451126"/></linearGradient>
+ <linearGradient id="line0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#701A3D"/><stop offset=".48" stop-color="#E5B5C7"/><stop offset="1" stop-color="#701A3D"/></linearGradient>
+ <radialGradient id="glow0"><stop offset="0" stop-color="#C77B9B" stop-opacity=".26"/><stop offset="1" stop-color="#C77B9B" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="112" rx="15" fill="url(#bg0)"/>
+<ellipse cx="906" cy="54" rx="280" ry="100" fill="url(#glow0)"/>
+<path d="M24 87H1176" stroke="#E5B5C7" stroke-opacity=".14"/>
+<path d="M24 87H1176" stroke="url(#line0)" stroke-width="2.2" stroke-dasharray="110 28"><animate attributeName="stroke-dashoffset" values="0;-276" dur="7s" repeatCount="indefinite"/></path>
+<path d="M56 27h22M56 27v22M78 27v22" fill="none" stroke="#C77B9B" stroke-width="1.5" stroke-opacity=".85"/>
+<text x="78" y="59" fill="#F8F0F3" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="1.8">01 / ABOUT ME</text>
+<circle cx="1110" cy="39" r="3" fill="#E5B5C7"><animate attributeName="opacity" values=".25;1;.25" dur="2.8s" repeatCount="indefinite"/></circle>
+<circle cx="1142" cy="59" r="2" fill="#C77B9B"><animate attributeName="opacity" values="1;.2;1" dur="3.6s" repeatCount="indefinite"/></circle>
+<circle cx="1080" cy="68" r="1.8" fill="#E5B5C7"><animate attributeName="opacity" values=".15;.9;.15" dur="2.2s" repeatCount="indefinite"/></circle>
+</svg>
