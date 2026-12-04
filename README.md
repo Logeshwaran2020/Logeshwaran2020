@@ -12,7 +12,9 @@
 
 ---
 
-## ✦ ABOUT ME
+<div align="center">
+<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cec2043a715c5762b2901ef2359be0cddcb5d4b5/assets/sections/about.svg" alt="01 / ABOUT ME" width="100%">
+</div>
 
 <table>
 <tr>
@@ -48,7 +50,9 @@ I enjoy building practical applications, connecting frontend interfaces with bac
 
 ---
 
-## ✦ EDUCATION
+<div align="center">
+<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cec2043a715c5762b2901ef2359be0cddcb5d4b5/assets/sections/education.svg" alt="02 / EDUCATION" width="100%">
+</div>
 
 <table>
 <tr>
@@ -63,7 +67,9 @@ I enjoy building practical applications, connecting frontend interfaces with bac
 
 ---
 
-## ✦ TECHNOLOGY STACK
+<div align="center">
+<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cec2043a715c5762b2901ef2359be0cddcb5d4b5/assets/sections/stack.svg" alt="03 / TECHNOLOGY STACK" width="100%">
+</div>
 
 <div align="center">
 
@@ -89,7 +95,9 @@ I enjoy building practical applications, connecting frontend interfaces with bac
 
 ---
 
-## ✦ FEATURED PROJECTS
+<div align="center">
+<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cec2043a715c5762b2901ef2359be0cddcb5d4b5/assets/sections/projects.svg" alt="04 / FEATURED PROJECTS" width="100%">
+</div>
 
 <table>
 <tr>
@@ -162,7 +170,9 @@ The source repository is private and is therefore not linked publicly.
 
 ---
 
-## ✦ LEARNING JOURNEY
+<div align="center">
+<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cec2043a715c5762b2901ef2359be0cddcb5d4b5/assets/sections/learning.svg" alt="05 / LEARNING JOURNEY" width="100%">
+</div>
 
 | Program | Organization | Stage |
 |:--|:--|:--|
@@ -171,7 +181,9 @@ The source repository is private and is therefore not linked publicly.
 
 ---
 
-## ✦ GITHUB & OPEN SOURCE
+<div align="center">
+<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cec2043a715c5762b2901ef2359be0cddcb5d4b5/assets/sections/github.svg" alt="06 / GITHUB & OPEN SOURCE" width="100%">
+</div>
 
 <div align="center">
 
@@ -185,7 +197,9 @@ The source repository is private and is therefore not linked publicly.
 
 ---
 
-## ✦ CONNECT WITH ME
+<div align="center">
+<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cec2043a715c5762b2901ef2359be0cddcb5d4b5/assets/sections/connect.svg" alt="07 / CONNECT" width="100%">
+</div>
 
 <div align="center">
 <a href="https://github.com/Logeshwaran2020"><img src="https://img.shields.io/badge/GITHUB-LOGESHWARAN2020-451126?style=for-the-badge&logo=github&logoColor=F8F0F3" alt="GitHub profile"></a>
