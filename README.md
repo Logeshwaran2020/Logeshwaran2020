@@ -13,7 +13,7 @@
 ---
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cec2043a715c5762b2901ef2359be0cddcb5d4b5/assets/sections/about.svg" alt="01 / ABOUT ME" width="100%">
+<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cb5e43baa38cd53e7b68c8b4523420a077ab509e/assets/sections/about.svg" alt="01 / ABOUT ME" width="100%">
 </div>
 
 <table>
@@ -51,7 +51,7 @@ I enjoy building practical applications, connecting frontend interfaces with bac
 ---
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cec2043a715c5762b2901ef2359be0cddcb5d4b5/assets/sections/education.svg" alt="02 / EDUCATION" width="100%">
+<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cb5e43baa38cd53e7b68c8b4523420a077ab509e/assets/sections/education.svg" alt="02 / EDUCATION" width="100%">
 </div>
 
 <table>
@@ -68,7 +68,7 @@ I enjoy building practical applications, connecting frontend interfaces with bac
 ---
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cec2043a715c5762b2901ef2359be0cddcb5d4b5/assets/sections/stack.svg" alt="03 / TECHNOLOGY STACK" width="100%">
+<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cb5e43baa38cd53e7b68c8b4523420a077ab509e/assets/sections/stack.svg" alt="03 / TECHNOLOGY STACK" width="100%">
 </div>
 
 <div align="center">
@@ -96,7 +96,7 @@ I enjoy building practical applications, connecting frontend interfaces with bac
 ---
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cec2043a715c5762b2901ef2359be0cddcb5d4b5/assets/sections/projects.svg" alt="04 / FEATURED PROJECTS" width="100%">
+<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cb5e43baa38cd53e7b68c8b4523420a077ab509e/assets/sections/projects.svg" alt="04 / FEATURED PROJECTS" width="100%">
 </div>
 
 <table>
@@ -171,7 +171,7 @@ The source repository is private and is therefore not linked publicly.
 ---
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cec2043a715c5762b2901ef2359be0cddcb5d4b5/assets/sections/learning.svg" alt="05 / LEARNING JOURNEY" width="100%">
+<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cb5e43baa38cd53e7b68c8b4523420a077ab509e/assets/sections/learning.svg" alt="05 / LEARNING JOURNEY" width="100%">
 </div>
 
 | Program | Organization | Stage |
@@ -182,7 +182,7 @@ The source repository is private and is therefore not linked publicly.
 ---
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cec2043a715c5762b2901ef2359be0cddcb5d4b5/assets/sections/github.svg" alt="06 / GITHUB & OPEN SOURCE" width="100%">
+<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cb5e43baa38cd53e7b68c8b4523420a077ab509e/assets/sections/github.svg" alt="06 / GITHUB & OPEN SOURCE" width="100%">
 </div>
 
 <div align="center">
@@ -198,7 +198,7 @@ The source repository is private and is therefore not linked publicly.
 ---
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cec2043a715c5762b2901ef2359be0cddcb5d4b5/assets/sections/connect.svg" alt="07 / CONNECT" width="100%">
+<img src="https://cdn.jsdelivr.net/gh/Logeshwaran2020/Logeshwaran2020@cb5e43baa38cd53e7b68c8b4523420a077ab509e/assets/sections/connect.svg" alt="07 / CONNECT" width="100%">
 </div>
 
 <div align="center">
