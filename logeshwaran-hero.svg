@@ -1,65 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Logeshwaran G. — Developer Profile</title>
-  <desc id="desc">A burgundy-themed developer banner with animated gradients, technical grid, orbit lines and glowing accents.</desc>
-  <defs>
-    <linearGradient id="lg-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#10070C"/>
-      <stop offset=".52" stop-color="#190B12"/>
-      <stop offset="1" stop-color="#451126"/>
-      <animate attributeName="x1" values="0;1;0" dur="14s" repeatCount="indefinite"/>
-    </linearGradient>
-    <linearGradient id="lg-accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#701A3D"/>
-      <stop offset=".5" stop-color="#E5B5C7"/>
-      <stop offset="1" stop-color="#C77B9B"/>
-      <animate attributeName="x2" values="1;0;1" dur="7s" repeatCount="indefinite"/>
-    </linearGradient>
-    <pattern id="lg-grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" fill="none" stroke="#E5B5C7" stroke-opacity=".10" stroke-width="1"/>
-      <circle cx="0" cy="0" r="1.2" fill="#E5B5C7" fill-opacity=".2"/>
-    </pattern>
-    <radialGradient id="lg-glow">
-      <stop offset="0" stop-color="#C77B9B" stop-opacity=".24"/>
-      <stop offset="1" stop-color="#C77B9B" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="lg-soft-glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <mask id="lg-fade">
-      <linearGradient id="lg-mask-grad" x1="0" y1="0" x2="1" y2="0">
-        <stop offset="0" stop-color="white"/>
-        <stop offset="1" stop-color="black"/>
-      </linearGradient>
-      <rect width="1200" height="360" fill="url(#lg-mask-grad)"/>
-    </mask>
-  </defs>
-  <rect width="1200" height="360" rx="24" fill="url(#lg-bg)"/>
-  <rect width="1200" height="360" rx="24" fill="url(#lg-grid)"/>
-  <ellipse cx="1010" cy="90" rx="280" ry="220" fill="url(#lg-glow)"/>
-  <ellipse cx="180" cy="350" rx="340" ry="180" fill="url(#lg-glow)"/>
-  <g fill="none" stroke="#C77B9B" stroke-opacity=".38">
-    <circle cx="1000" cy="176" r="112" stroke-dasharray="3 10"/>
-    <circle cx="1000" cy="176" r="150" stroke-dasharray="1 12"/>
-    <ellipse cx="1000" cy="176" rx="205" ry="70" transform="rotate(-28 1000 176)"/>
-    <path d="M790 176h420M1000 0v360" stroke-opacity=".16"/>
-  </g>
-  <g fill="#E5B5C7" opacity=".8">
-    <circle cx="850" cy="95" r="3"><animate attributeName="opacity" values=".25;1;.25" dur="3s" repeatCount="indefinite"/></circle>
-    <circle cx="1110" cy="235" r="2.5"><animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/></circle>
-    <circle cx="970" cy="42" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.6s" repeatCount="indefinite"/></circle>
-  </g>
-  <path d="M735 290 C830 250 850 310 940 270 S1080 220 1200 250" fill="none" stroke="url(#lg-accent)" stroke-width="2" stroke-dasharray="7 10" mask="url(#lg-fade)">
-    <animate attributeName="stroke-dashoffset" values="0;-68" dur="5s" repeatCount="indefinite"/>
-  </path>
-  <g font-family="Segoe UI, Arial, sans-serif">
-    <text x="82" y="105" fill="#C77B9B" font-size="15" letter-spacing="5">HELLO, I'M</text>
-    <text x="78" y="177" fill="#F8F0F3" font-size="58" font-weight="700" letter-spacing="1">LOGESHWARAN G.</text>
-    <rect x="82" y="202" width="470" height="3" rx="2" fill="url(#lg-accent)" filter="url(#lg-soft-glow)">
-      <animate attributeName="width" values="250;470;250" dur="6s" repeatCount="indefinite"/>
-    </rect>
-    <text x="82" y="244" fill="#E5B5C7" font-size="21" letter-spacing="1.5">ASPIRING FULL-STACK DEVELOPER</text>
-    <text x="82" y="280" fill="#F8F0F3" fill-opacity=".72" font-size="15">Java  •  Spring Boot  •  React  •  JavaScript  •  MySQL</text>
-  </g>
-  <path d="M30 30h22M30 30v22M1170 30h-22M1170 30v22M30 330h22M30 330v-22M1170 330h-22M1170 330v-22" fill="none" stroke="#C77B9B" stroke-opacity=".65" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="hero-title hero-desc">
+<title id="hero-title">Logeshwaran G — Full-Stack Developer</title><desc id="hero-desc">Midnight burgundy developer banner with animated orbit, gradients and code panel.</desc>
+<defs>
+<linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090509"/><stop offset=".55" stop-color="#190B12"/><stop offset="1" stop-color="#451126"/></linearGradient>
+<linearGradient id="hmetal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#701A3D"/><stop offset=".5" stop-color="#E5B5C7"/><stop offset="1" stop-color="#C77B9B"><animate attributeName="x1" values="0;1;0" dur="8s" repeatCount="indefinite"/></linearGradient>
+<radialGradient id="haura"><stop offset="0" stop-color="#C77B9B" stop-opacity=".28"/><stop offset="1" stop-color="#C77B9B" stop-opacity="0"/></radialGradient>
+<pattern id="hgrid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#E5B5C7" stroke-opacity=".08"/></pattern>
+<filter id="hglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="430" rx="26" fill="url(#hbg)"/><rect width="1200" height="430" rx="26" fill="url(#hgrid)"/>
+<ellipse cx="1000" cy="200" rx="340" ry="290" fill="url(#haura)"/><ellipse cx="80" cy="420" rx="350" ry="190" fill="url(#haura)"/>
+<g fill="none" stroke="#C77B9B" stroke-opacity=".34"><circle cx="1010" cy="205" r="142" stroke-dasharray="2 10"><animateTransform attributeName="transform" type="rotate" from="0 1010 205" to="360 1010 205" dur="70s" repeatCount="indefinite"/></circle><ellipse cx="1010" cy="205" rx="205" ry="75" transform="rotate(-32 1010 205)"/><ellipse cx="1010" cy="205" rx="205" ry="75" transform="rotate(48 1010 205)"/></g>
+<g fill="#E5B5C7"><circle cx="870" cy="100" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="1130" cy="280" r="2.5"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle></g>
+<text x="78" y="86" fill="#C77B9B" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="5">PERSONAL DEVELOPER PORTFOLIO</text>
+<text x="74" y="174" fill="#F8F0F3" font-family="Segoe UI,Arial,sans-serif" font-size="65" font-weight="700">LOGESHWARAN G.</text>
+<rect x="80" y="198" width="470" height="3" rx="2" fill="url(#hmetal)" filter="url(#hglow)"><animate attributeName="width" values="180;470;180" dur="7s" repeatCount="indefinite"/></rect>
+<text x="80" y="246" fill="#E5B5C7" font-family="Segoe UI,Arial,sans-serif" font-size="23" letter-spacing="2">ASPIRING FULL-STACK DEVELOPER</text>
+<text x="80" y="284" fill="#F8F0F3" fill-opacity=".76" font-family="Segoe UI,Arial,sans-serif" font-size="16">M.E. Computer Science &amp; Engineering  ·  2024–2026</text>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">
+<rect x="80" y="316" width="104" height="31" rx="15" fill="#451126" stroke="#C77B9B"/><text x="132" y="336" text-anchor="middle" fill="#F8F0F3">JAVA</text>
+<rect x="194" y="316" width="126" height="31" rx="15" fill="#451126" stroke="#C77B9B"/><text x="257" y="336" text-anchor="middle" fill="#F8F0F3">SPRING BOOT</text>
+<rect x="330" y="316" width="96" height="31" rx="15" fill="#451126" stroke="#C77B9B"/><text x="378" y="336" text-anchor="middle" fill="#F8F0F3">REACT</text>
+<rect x="436" y="316" width="112" height="31" rx="15" fill="#451126" stroke="#C77B9B"/><text x="492" y="336" text-anchor="middle" fill="#F8F0F3">MYSQL</text></g>
+<g transform="translate(790 125)"><rect width="330" height="190" rx="15" fill="#10070C" fill-opacity=".84" stroke="#C77B9B" stroke-opacity=".5"/><path d="M0 43H330" stroke="#C77B9B" stroke-opacity=".25"/><circle cx="22" cy="22" r="5" fill="#C77B9B"/><circle cx="41" cy="22" r="5" fill="#701A3D"/><circle cx="60" cy="22" r="5" fill="#E5B5C7"/><g font-family="Consolas,monospace" font-size="13"><text x="22" y="75" fill="#C77B9B">const</text><text x="66" y="75" fill="#F8F0F3"> developer = {</text><text x="37" y="101" fill="#E5B5C7">name:</text><text x="91" y="101" fill="#F8F0F3">'Logeshwaran'</text><text x="37" y="127" fill="#E5B5C7">focus:</text><text x="91" y="127" fill="#F8F0F3">'Full-Stack'</text><text x="37" y="153" fill="#E5B5C7">mindset:</text><text x="112" y="153" fill="#F8F0F3">'Keep Building'</text><text x="22" y="177" fill="#C77B9B">};</text></g></g>
+<path d="M0 392C220 365 330 420 530 390S890 360 1200 398" fill="none" stroke="url(#hmetal)" stroke-width="1.5" stroke-dasharray="6 10"><animate attributeName="stroke-dashoffset" values="0;-64" dur="6s" repeatCount="indefinite"/></path>
+<path d="M28 28h22M28 28v22M1172 28h-22M1172 28v22M28 402h22M28 402v-22M1172 402h-22M1172 402v-22" fill="none" stroke="#C77B9B" stroke-opacity=".7" stroke-width="2"/>
 </svg>
